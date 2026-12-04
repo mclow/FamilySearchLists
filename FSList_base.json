@@ -1186,8 +1186,8 @@
   {
     "collectionId": "5000280",
     "endYear": 1936,
-    "fsImageCount": 2936311,
-    "imageCount": 2936311,
+    "fsImageCount": 2936313,
+    "imageCount": 2936313,
     "lastUpdatedMillis": 1775235602701,
     "placeIds": [
       1927135
@@ -3604,11 +3604,11 @@
     "endYear": 1915,
     "fsImageCount": 441374,
     "imageCount": 441374,
-    "lastUpdatedMillis": 1770135776216,
+    "lastUpdatedMillis": 1796324013191,
     "placeIds": [
       1927021
     ],
-    "recordCount": 1476823,
+    "recordCount": 1419439,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1649,
@@ -3620,11 +3620,11 @@
     "endYear": 1965,
     "fsImageCount": 885084,
     "imageCount": 885084,
-    "lastUpdatedMillis": 1758561662498,
+    "lastUpdatedMillis": 1796324013191,
     "placeIds": [
       1927072
     ],
-    "recordCount": 2557113,
+    "recordCount": 2583872,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1700,
@@ -4130,8 +4130,8 @@
   {
     "collectionId": "4469403",
     "endYear": 2023,
-    "fsImageCount": 454291,
-    "imageCount": 454291,
+    "fsImageCount": 454292,
+    "imageCount": 454292,
     "lastUpdatedMillis": 1717808732855,
     "placeIds": [
       1927159
@@ -4370,8 +4370,8 @@
   {
     "collectionId": "4469402",
     "endYear": 2022,
-    "fsImageCount": 906320,
-    "imageCount": 906320,
+    "fsImageCount": 906323,
+    "imageCount": 906323,
     "lastUpdatedMillis": 1717808719526,
     "placeIds": [
       1927159
@@ -10529,11 +10529,11 @@
     "imageCount": 1381210,
     "lastUpdatedMillis": 1772495455323,
     "placeIds": [
-      1927124
+      1927167
     ],
     "recordCount": 3150368,
-    "recordType": "GOVERNMENT",
-    "region": "CARIBBEAN_CENTRAL_AMERICA",
+    "recordType": "VITAL",
+    "region": "EUROPE",
     "startYear": 1704,
     "title": "El Salvador, Civil Registration, 1704-2001",
     "waypointUrl": "https://www.familysearch.org/service/cds/recapi/collections/1821208/waypoints"
@@ -15214,7 +15214,7 @@
     "endYear": 1879,
     "fsImageCount": 3390978,
     "imageCount": 3390978,
-    "lastUpdatedMillis": 1768691671717,
+    "lastUpdatedMillis": 1796151181286,
     "placeIds": [
       1927089
     ],
@@ -22358,11 +22358,11 @@
     "endYear": 1879,
     "fsImageCount": 10723,
     "imageCount": 10723,
-    "lastUpdatedMillis": 1742412204719,
+    "lastUpdatedMillis": 1796151350924,
     "placeIds": [
       1927084
     ],
-    "recordCount": 239097,
+    "recordCount": 305529,
     "recordType": "LEGAL",
     "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1828,
@@ -29834,7 +29834,7 @@
     "placeIds": [
       52
     ],
-    "recordCount": 0,
+    "recordCount": 61903,
     "recordType": "LEGAL",
     "region": "UNITED_STATES",
     "startYear": 1686,
@@ -33318,7 +33318,7 @@
     "endYear": 1936,
     "fsImageCount": 3386730,
     "imageCount": 3386730,
-    "lastUpdatedMillis": 1789073328866,
+    "lastUpdatedMillis": 1796073125783,
     "placeIds": [
       1927051
     ],
@@ -34669,7 +34669,7 @@
     "recordCount": 0,
     "recordType": "VITAL",
     "region": "EUROPE",
-    "startYear": 1527,
+    "startYear": 1526,
     "title": "Netherlands, Zeeland, Church Records, 1527-1907",
     "waypointUrl": "https://www.familysearch.org/service/cds/recapi/collections/2036997/waypoints"
   },
@@ -38307,22 +38307,6 @@
     "region": "UNITED_STATES",
     "startYear": 1816,
     "title": "Ohio, Clermont County Tax Records, 1816-1900",
-    "waypointUrl": null
-  },
-  {
-    "collectionId": "5000792",
-    "endYear": 1971,
-    "fsImageCount": 146566,
-    "imageCount": 146566,
-    "lastUpdatedMillis": 1794849264911,
-    "placeIds": [
-      43
-    ],
-    "recordCount": 184274,
-    "recordType": "LEGAL",
-    "region": "UNITED_STATES",
-    "startYear": 1790,
-    "title": "Ohio, Clermont County, Probate Records, 1790-1971",
     "waypointUrl": null
   },
   {
@@ -42842,11 +42826,11 @@
     "endYear": 1998,
     "fsImageCount": 869405,
     "imageCount": 869405,
-    "lastUpdatedMillis": 1792665378690,
+    "lastUpdatedMillis": 1796153544927,
     "placeIds": [
       1927058
     ],
-    "recordCount": 3123171,
+    "recordCount": 3155648,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1334,
@@ -50214,8 +50198,8 @@
   {
     "collectionId": "4464515",
     "endYear": 1950,
-    "fsImageCount": 52763251,
-    "imageCount": 52763251,
+    "fsImageCount": 52764157,
+    "imageCount": 52764157,
     "lastUpdatedMillis": 1718589580181,
     "placeIds": [
       1
@@ -51654,8 +51638,8 @@
   {
     "collectionId": "5000145",
     "endYear": 2023,
-    "fsImageCount": 28208194,
-    "imageCount": 28208194,
+    "fsImageCount": 28208193,
+    "imageCount": 28208193,
     "lastUpdatedMillis": 1721686400349,
     "placeIds": [
       1
@@ -51884,7 +51868,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 413857768,
+    "recordCount": 413857758,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1970,
@@ -54518,15 +54502,15 @@
   {
     "collectionId": "2072798",
     "endYear": 1912,
-    "fsImageCount": 0,
-    "imageCount": 484848,
+    "fsImageCount": 33200,
+    "imageCount": 33200,
     "lastUpdatedMillis": 1758625540444,
     "placeIds": [
-      1927080
+      1986311
     ],
     "recordCount": 162277,
     "recordType": "VITAL",
-    "region": "AUSTRALIA_NEW_ZEALAND",
+    "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1537,
     "title": "Wales, Anglesey, Parish Registers, 1538-1912",
     "waypointUrl": null
@@ -54538,11 +54522,11 @@
     "imageCount": 0,
     "lastUpdatedMillis": 1766817029332,
     "placeIds": [
-      1927080
+      1986311
     ],
     "recordCount": 680572,
     "recordType": "VITAL",
-    "region": "AUSTRALIA_NEW_ZEALAND",
+    "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1541,
     "title": "Wales, Births and Baptisms, 1541-1907",
     "waypointUrl": null
@@ -54650,11 +54634,11 @@
     "imageCount": 0,
     "lastUpdatedMillis": 1758627270835,
     "placeIds": [
-      1927080
+      1986311
     ],
     "recordCount": 2402,
     "recordType": "VITAL",
-    "region": "AUSTRALIA_NEW_ZEALAND",
+    "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1586,
     "title": "Wales, Deaths and Burials, 1586-1885",
     "waypointUrl": null
@@ -54662,8 +54646,8 @@
   {
     "collectionId": "1419318",
     "endYear": 1912,
-    "fsImageCount": 0,
-    "imageCount": 718898,
+    "fsImageCount": 684833,
+    "imageCount": 684833,
     "lastUpdatedMillis": 1789137984276,
     "placeIds": [
       1986311
@@ -54678,8 +54662,8 @@
   {
     "collectionId": "1426674",
     "endYear": 1912,
-    "fsImageCount": 0,
-    "imageCount": 518367,
+    "fsImageCount": 515181,
+    "imageCount": 515181,
     "lastUpdatedMillis": 1769409171405,
     "placeIds": [
       1986311
@@ -54742,8 +54726,8 @@
   {
     "collectionId": "2075047",
     "endYear": 1912,
-    "fsImageCount": 0,
-    "imageCount": 753761,
+    "fsImageCount": 627181,
+    "imageCount": 627181,
     "lastUpdatedMillis": 1789117373457,
     "placeIds": [
       1986311
@@ -54778,11 +54762,11 @@
     "imageCount": 0,
     "lastUpdatedMillis": 1766815378122,
     "placeIds": [
-      1927080
+      1986311
     ],
     "recordCount": 34686,
     "recordType": "VITAL",
-    "region": "AUSTRALIA_NEW_ZEALAND",
+    "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1541,
     "title": "Wales, Marriages, 1541-1900",
     "waypointUrl": null
@@ -54790,15 +54774,15 @@
   {
     "collectionId": "2075049",
     "endYear": 1912,
-    "fsImageCount": 0,
-    "imageCount": 146135,
+    "fsImageCount": 10982,
+    "imageCount": 10982,
     "lastUpdatedMillis": 1758635155910,
     "placeIds": [
-      1927080
+      1986311
     ],
     "recordCount": 32618,
     "recordType": "VITAL",
-    "region": "AUSTRALIA_NEW_ZEALAND",
+    "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1537,
     "title": "Wales, Merionethshire, Parish Registers, 1538-1912",
     "waypointUrl": null
@@ -54838,13 +54822,13 @@
   {
     "collectionId": "2075051",
     "endYear": 1912,
-    "fsImageCount": 0,
-    "imageCount": 297723,
+    "fsImageCount": 59153,
+    "imageCount": 59153,
     "lastUpdatedMillis": 1766809781661,
     "placeIds": [
       1986311
     ],
-    "recordCount": 182928,
+    "recordCount": 254998,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1537,
@@ -54854,15 +54838,15 @@
   {
     "collectionId": "2075048",
     "endYear": 1912,
-    "fsImageCount": 0,
-    "imageCount": 416043,
+    "fsImageCount": 389232,
+    "imageCount": 389232,
     "lastUpdatedMillis": 1758635679621,
     "placeIds": [
-      1927080
+      1986311
     ],
     "recordCount": 380258,
     "recordType": "VITAL",
-    "region": "AUSTRALIA_NEW_ZEALAND",
+    "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1537,
     "title": "Wales, Montgomeryshire, Parish Registers, 1538-1912",
     "waypointUrl": null
@@ -54870,7 +54854,7 @@
   {
     "collectionId": "1419323",
     "endYear": 1912,
-    "fsImageCount": 0,
+    "fsImageCount": 378652,
     "imageCount": 378652,
     "lastUpdatedMillis": 1789117373457,
     "placeIds": [
@@ -54890,11 +54874,11 @@
     "imageCount": 112068,
     "lastUpdatedMillis": 1777927004001,
     "placeIds": [
-      1927080
+      1986311
     ],
     "recordCount": 1041288,
     "recordType": "LEGAL",
-    "region": "AUSTRALIA_NEW_ZEALAND",
+    "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1543,
     "title": "Wales, Probate Abstracts, 1544-1858",
     "waypointUrl": "https://www.familysearch.org/service/cds/recapi/collections/1876640/waypoints"
@@ -54902,8 +54886,8 @@
   {
     "collectionId": "2075050",
     "endYear": 1912,
-    "fsImageCount": 0,
-    "imageCount": 115726,
+    "fsImageCount": 11177,
+    "imageCount": 11177,
     "lastUpdatedMillis": 1758635327264,
     "placeIds": [
       1986311
