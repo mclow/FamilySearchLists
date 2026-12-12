@@ -16,6 +16,22 @@
     "waypointUrl": null
   },
   {
+    "collectionId": "5000647",
+    "endYear": 1844,
+    "fsImageCount": 2875,
+    "imageCount": 2875,
+    "lastUpdatedMillis": 1796862590616,
+    "placeIds": [
+      1927089
+    ],
+    "recordCount": 21082,
+    "recordType": "VITAL",
+    "region": "EUROPE",
+    "startYear": 1704,
+    "title": "Africa, French Colonial Religious Records, 1700-1850",
+    "waypointUrl": null
+  },
+  {
     "collectionId": "1743384",
     "endYear": 1992,
     "fsImageCount": 1231203,
@@ -148,11 +164,11 @@
     "endYear": 1939,
     "fsImageCount": 48659,
     "imageCount": 48659,
-    "lastUpdatedMillis": 1790373833387,
+    "lastUpdatedMillis": 1796774572442,
     "placeIds": [
       33
     ],
-    "recordCount": 258125,
+    "recordCount": 271488,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1881,
@@ -162,13 +178,13 @@
   {
     "collectionId": "1674670",
     "endYear": 1952,
-    "fsImageCount": 13353,
-    "imageCount": 13353,
-    "lastUpdatedMillis": 1790373833387,
+    "fsImageCount": 11703,
+    "imageCount": 11703,
+    "lastUpdatedMillis": 1796774572442,
     "placeIds": [
       33
     ],
-    "recordCount": 71989,
+    "recordCount": 73443,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1881,
@@ -324,7 +340,7 @@
     "endYear": 1985,
     "fsImageCount": 322058,
     "imageCount": 322058,
-    "lastUpdatedMillis": 1700225039211,
+    "lastUpdatedMillis": 1796774572442,
     "placeIds": [
       33
     ],
@@ -420,11 +436,11 @@
     "endYear": 1996,
     "fsImageCount": 150111,
     "imageCount": 150111,
-    "lastUpdatedMillis": 1744391818263,
+    "lastUpdatedMillis": 1796774572442,
     "placeIds": [
       33
     ],
-    "recordCount": 701463,
+    "recordCount": 702873,
     "recordType": "GOVERNMENT",
     "region": "UNITED_STATES",
     "startYear": 1834,
@@ -836,11 +852,11 @@
     "endYear": 1978,
     "fsImageCount": 998148,
     "imageCount": 998148,
-    "lastUpdatedMillis": 1790016616420,
+    "lastUpdatedMillis": 1796851635579,
     "placeIds": [
       1927135
     ],
-    "recordCount": 1594908,
+    "recordCount": 1887146,
     "recordType": "VITAL",
     "region": "SOUTH_AMERICA",
     "startYear": 1640,
@@ -1010,13 +1026,13 @@
   {
     "collectionId": "4475260",
     "endYear": 1895,
-    "fsImageCount": 8173,
-    "imageCount": 8173,
-    "lastUpdatedMillis": 1764940884241,
+    "fsImageCount": 11883,
+    "imageCount": 11883,
+    "lastUpdatedMillis": 1796859817174,
     "placeIds": [
       1927135
     ],
-    "recordCount": 420226,
+    "recordCount": 518158,
     "recordType": "CENSUS",
     "region": "SOUTH_AMERICA",
     "startYear": 1778,
@@ -4370,8 +4386,8 @@
   {
     "collectionId": "4469402",
     "endYear": 2022,
-    "fsImageCount": 906323,
-    "imageCount": 906323,
+    "fsImageCount": 906341,
+    "imageCount": 906341,
     "lastUpdatedMillis": 1717808719526,
     "placeIds": [
       1927159
@@ -10563,7 +10579,7 @@
     "placeIds": [
       1986340
     ],
-    "recordCount": 10313961,
+    "recordCount": 10319440,
     "recordType": "VITAL",
     "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1538,
@@ -10898,7 +10914,7 @@
     "placeIds": [
       1986340
     ],
-    "recordCount": 39238787,
+    "recordCount": 39288640,
     "recordType": "VITAL",
     "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1538,
@@ -15370,22 +15386,6 @@
     "waypointUrl": null
   },
   {
-    "collectionId": "2858066",
-    "endYear": 1876,
-    "fsImageCount": 5599,
-    "imageCount": 5599,
-    "lastUpdatedMillis": 1768703986513,
-    "placeIds": [
-      1927089
-    ],
-    "recordCount": 297157,
-    "recordType": "CENSUS",
-    "region": "EUROPE",
-    "startYear": 1876,
-    "title": "France, Vienne, Census, 1876",
-    "waypointUrl": null
-  },
-  {
     "collectionId": "2854336",
     "endYear": 1876,
     "fsImageCount": 4320,
@@ -15398,6 +15398,22 @@
     "recordType": "CENSUS",
     "region": "EUROPE",
     "startYear": 1836,
+    "title": "France, Vienne, Census, 1876",
+    "waypointUrl": null
+  },
+  {
+    "collectionId": "2858066",
+    "endYear": 1876,
+    "fsImageCount": 5599,
+    "imageCount": 5599,
+    "lastUpdatedMillis": 1768703986513,
+    "placeIds": [
+      1927089
+    ],
+    "recordCount": 297157,
+    "recordType": "CENSUS",
+    "region": "EUROPE",
+    "startYear": 1876,
     "title": "France, Vienne, Census, 1876",
     "waypointUrl": null
   },
@@ -16386,7 +16402,7 @@
     "placeIds": [
       1927074
     ],
-    "recordCount": 22542265,
+    "recordCount": 22496677,
     "recordType": "CHURCH_RECORD",
     "region": "EUROPE",
     "startYear": 1557,
@@ -16482,7 +16498,7 @@
     "placeIds": [
       1927074
     ],
-    "recordCount": 2623165,
+    "recordCount": 2605891,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1581,
@@ -16626,7 +16642,7 @@
     "placeIds": [
       1927074
     ],
-    "recordCount": 5045792,
+    "recordCount": 5037625,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1557,
@@ -19226,7 +19242,7 @@
     "placeIds": [
       13
     ],
-    "recordCount": 43615,
+    "recordCount": 44332,
     "recordType": "LEGAL",
     "region": "UNITED_STATES",
     "startYear": 1861,
@@ -21290,7 +21306,7 @@
     "placeIds": [
       51
     ],
-    "recordCount": 386750,
+    "recordCount": 386791,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1830,
@@ -21370,7 +21386,7 @@
     "placeIds": [
       51
     ],
-    "recordCount": 88313,
+    "recordCount": 88699,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1837,
@@ -21386,7 +21402,7 @@
     "placeIds": [
       51
     ],
-    "recordCount": 20371,
+    "recordCount": 21031,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1845,
@@ -21642,7 +21658,7 @@
     "placeIds": [
       51
     ],
-    "recordCount": 191286,
+    "recordCount": 191381,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1809,
@@ -30146,6 +30162,22 @@
     "waypointUrl": null
   },
   {
+    "collectionId": "5000635",
+    "endYear": 1810,
+    "fsImageCount": 7160,
+    "imageCount": 7160,
+    "lastUpdatedMillis": 1796862671125,
+    "placeIds": [
+      1927098
+    ],
+    "recordCount": 53013,
+    "recordType": "VITAL",
+    "region": "OTHER",
+    "startYear": 1700,
+    "title": "Mauritius (\u00cele de France), ANOM, Religious Records, 1700-1810",
+    "waypointUrl": null
+  },
+  {
     "collectionId": "5000640",
     "endYear": 1820,
     "fsImageCount": 6029,
@@ -37034,7 +37066,7 @@
     "placeIds": [
       1927083
     ],
-    "recordCount": 2167900,
+    "recordCount": 2232478,
     "recordType": "VITAL",
     "region": "AUSTRALIA_NEW_ZEALAND",
     "startYear": 1835,
@@ -40350,7 +40382,7 @@
     "placeIds": [
       23
     ],
-    "recordCount": 2512643,
+    "recordCount": 2510907,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1709,
@@ -40472,13 +40504,13 @@
   {
     "collectionId": "3535178",
     "endYear": 1999,
-    "fsImageCount": 133081,
-    "imageCount": 133081,
+    "fsImageCount": 121263,
+    "imageCount": 121263,
     "lastUpdatedMillis": 1718435543691,
     "placeIds": [
       23
     ],
-    "recordCount": 1132926,
+    "recordCount": 1149297,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1720,
@@ -40494,7 +40526,7 @@
     "placeIds": [
       23
     ],
-    "recordCount": 178440,
+    "recordCount": 178738,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1780,
@@ -44330,7 +44362,7 @@
     "endYear": 1918,
     "fsImageCount": 116428,
     "imageCount": 116428,
-    "lastUpdatedMillis": 1769968265885,
+    "lastUpdatedMillis": 1796826123413,
     "placeIds": [
       1927180
     ],
@@ -45596,11 +45628,11 @@
     "endYear": 1940,
     "fsImageCount": 0,
     "imageCount": 0,
-    "lastUpdatedMillis": 1792778742004,
+    "lastUpdatedMillis": 1796662336376,
     "placeIds": [
       1927167
     ],
-    "recordCount": 7861151,
+    "recordCount": 7861132,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1501,
@@ -46108,11 +46140,11 @@
     "endYear": 1950,
     "fsImageCount": 0,
     "imageCount": 0,
-    "lastUpdatedMillis": 1792778742004,
+    "lastUpdatedMillis": 1796662336376,
     "placeIds": [
       1927167
     ],
-    "recordCount": 2198100,
+    "recordCount": 2196427,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1565,
@@ -47216,7 +47248,7 @@
     "placeIds": [
       57
     ],
-    "recordCount": 181006,
+    "recordCount": 185925,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1828,
@@ -47344,7 +47376,7 @@
     "placeIds": [
       57
     ],
-    "recordCount": 5040109,
+    "recordCount": 5008404,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1790,
@@ -49168,7 +49200,7 @@
     "placeIds": [
       1927132
     ],
-    "recordCount": 204678,
+    "recordCount": 204675,
     "recordType": "CENSUS",
     "region": "EUROPE",
     "startYear": 1795,
@@ -49884,7 +49916,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 3587571,
+    "recordCount": 3046034,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1850,
@@ -50168,7 +50200,7 @@
     "endYear": 1930,
     "fsImageCount": 2957015,
     "imageCount": 2957015,
-    "lastUpdatedMillis": 1793417961756,
+    "lastUpdatedMillis": 1796884231383,
     "placeIds": [
       1
     ],
@@ -50956,7 +50988,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 29731,
+    "recordCount": 29377,
     "recordType": "LEGAL",
     "region": "UNITED_STATES",
     "startYear": 1780,
@@ -51212,7 +51244,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 17301,
+    "recordCount": 13590,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1733,
@@ -51638,8 +51670,8 @@
   {
     "collectionId": "5000145",
     "endYear": 2023,
-    "fsImageCount": 28208193,
-    "imageCount": 28208193,
+    "fsImageCount": 28208175,
+    "imageCount": 28208175,
     "lastUpdatedMillis": 1721686400349,
     "placeIds": [
       1
@@ -51752,11 +51784,11 @@
     "endYear": 2009,
     "fsImageCount": 0,
     "imageCount": 0,
-    "lastUpdatedMillis": 1793111315896,
+    "lastUpdatedMillis": 1796828137437,
     "placeIds": [
       1
     ],
-    "recordCount": 875600505,
+    "recordCount": 875600494,
     "recordType": "OTHER",
     "region": "UNITED_STATES",
     "startYear": 1970,
@@ -51868,7 +51900,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 413857758,
+    "recordCount": 413857741,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1970,
@@ -53932,7 +53964,7 @@
     "placeIds": [
       46
     ],
-    "recordCount": 1548224,
+    "recordCount": 1544942,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1584,
@@ -54268,7 +54300,7 @@
     "placeIds": [
       46
     ],
-    "recordCount": 898194,
+    "recordCount": 896890,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1785,
@@ -54454,13 +54486,13 @@
   {
     "collectionId": "4231103",
     "endYear": 1934,
-    "fsImageCount": 108028,
-    "imageCount": 108028,
+    "fsImageCount": 108047,
+    "imageCount": 108047,
     "lastUpdatedMillis": 1749480366079,
     "placeIds": [
       46
     ],
-    "recordCount": 2064686,
+    "recordCount": 3190821,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1853,
@@ -54506,11 +54538,11 @@
     "imageCount": 33200,
     "lastUpdatedMillis": 1758625540444,
     "placeIds": [
-      1986311
+      1927080
     ],
     "recordCount": 162277,
     "recordType": "VITAL",
-    "region": "UNITED_KINGDOM_IRELAND",
+    "region": "AUSTRALIA_NEW_ZEALAND",
     "startYear": 1537,
     "title": "Wales, Anglesey, Parish Registers, 1538-1912",
     "waypointUrl": null
@@ -54522,11 +54554,11 @@
     "imageCount": 0,
     "lastUpdatedMillis": 1766817029332,
     "placeIds": [
-      1986311
+      1927080
     ],
     "recordCount": 680572,
     "recordType": "VITAL",
-    "region": "UNITED_KINGDOM_IRELAND",
+    "region": "AUSTRALIA_NEW_ZEALAND",
     "startYear": 1541,
     "title": "Wales, Births and Baptisms, 1541-1907",
     "waypointUrl": null
@@ -54634,11 +54666,11 @@
     "imageCount": 0,
     "lastUpdatedMillis": 1758627270835,
     "placeIds": [
-      1986311
+      1927080
     ],
     "recordCount": 2402,
     "recordType": "VITAL",
-    "region": "UNITED_KINGDOM_IRELAND",
+    "region": "AUSTRALIA_NEW_ZEALAND",
     "startYear": 1586,
     "title": "Wales, Deaths and Burials, 1586-1885",
     "waypointUrl": null
@@ -54646,8 +54678,8 @@
   {
     "collectionId": "1419318",
     "endYear": 1912,
-    "fsImageCount": 684833,
-    "imageCount": 684833,
+    "fsImageCount": 718707,
+    "imageCount": 718707,
     "lastUpdatedMillis": 1789137984276,
     "placeIds": [
       1986311
@@ -54662,8 +54694,8 @@
   {
     "collectionId": "1426674",
     "endYear": 1912,
-    "fsImageCount": 515181,
-    "imageCount": 515181,
+    "fsImageCount": 518393,
+    "imageCount": 518393,
     "lastUpdatedMillis": 1769409171405,
     "placeIds": [
       1986311
@@ -54726,8 +54758,8 @@
   {
     "collectionId": "2075047",
     "endYear": 1912,
-    "fsImageCount": 627181,
-    "imageCount": 627181,
+    "fsImageCount": 728357,
+    "imageCount": 728357,
     "lastUpdatedMillis": 1789117373457,
     "placeIds": [
       1986311
@@ -54762,11 +54794,11 @@
     "imageCount": 0,
     "lastUpdatedMillis": 1766815378122,
     "placeIds": [
-      1986311
+      1927080
     ],
     "recordCount": 34686,
     "recordType": "VITAL",
-    "region": "UNITED_KINGDOM_IRELAND",
+    "region": "AUSTRALIA_NEW_ZEALAND",
     "startYear": 1541,
     "title": "Wales, Marriages, 1541-1900",
     "waypointUrl": null
@@ -54778,11 +54810,11 @@
     "imageCount": 10982,
     "lastUpdatedMillis": 1758635155910,
     "placeIds": [
-      1986311
+      1927080
     ],
     "recordCount": 32618,
     "recordType": "VITAL",
-    "region": "UNITED_KINGDOM_IRELAND",
+    "region": "AUSTRALIA_NEW_ZEALAND",
     "startYear": 1537,
     "title": "Wales, Merionethshire, Parish Registers, 1538-1912",
     "waypointUrl": null
@@ -54838,15 +54870,15 @@
   {
     "collectionId": "2075048",
     "endYear": 1912,
-    "fsImageCount": 389232,
-    "imageCount": 389232,
+    "fsImageCount": 415943,
+    "imageCount": 415943,
     "lastUpdatedMillis": 1758635679621,
     "placeIds": [
-      1986311
+      1927080
     ],
     "recordCount": 380258,
     "recordType": "VITAL",
-    "region": "UNITED_KINGDOM_IRELAND",
+    "region": "AUSTRALIA_NEW_ZEALAND",
     "startYear": 1537,
     "title": "Wales, Montgomeryshire, Parish Registers, 1538-1912",
     "waypointUrl": null
@@ -54874,11 +54906,11 @@
     "imageCount": 112068,
     "lastUpdatedMillis": 1777927004001,
     "placeIds": [
-      1986311
+      1927080
     ],
     "recordCount": 1041288,
     "recordType": "LEGAL",
-    "region": "UNITED_KINGDOM_IRELAND",
+    "region": "AUSTRALIA_NEW_ZEALAND",
     "startYear": 1543,
     "title": "Wales, Probate Abstracts, 1544-1858",
     "waypointUrl": "https://www.familysearch.org/service/cds/recapi/collections/1876640/waypoints"
@@ -55527,7 +55559,7 @@
     "collectionId": "1417434",
     "endYear": 1999,
     "fsImageCount": 0,
-    "imageCount": 2379671,
+    "imageCount": 2379672,
     "lastUpdatedMillis": 1775603248832,
     "placeIds": [
       28
