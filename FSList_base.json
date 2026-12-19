@@ -834,8 +834,8 @@
   {
     "collectionId": "5000041",
     "endYear": 2018,
-    "fsImageCount": 111768,
-    "imageCount": 111768,
+    "fsImageCount": 111772,
+    "imageCount": 111772,
     "lastUpdatedMillis": 1717817596477,
     "placeIds": [
       1927135
@@ -852,7 +852,7 @@
     "endYear": 1978,
     "fsImageCount": 998148,
     "imageCount": 998148,
-    "lastUpdatedMillis": 1796851635579,
+    "lastUpdatedMillis": 1797444135370,
     "placeIds": [
       1927135
     ],
@@ -1026,8 +1026,8 @@
   {
     "collectionId": "4475260",
     "endYear": 1895,
-    "fsImageCount": 11883,
-    "imageCount": 11883,
+    "fsImageCount": 12746,
+    "imageCount": 12746,
     "lastUpdatedMillis": 1796859817174,
     "placeIds": [
       1927135
@@ -1202,8 +1202,8 @@
   {
     "collectionId": "5000280",
     "endYear": 1936,
-    "fsImageCount": 2936313,
-    "imageCount": 2936313,
+    "fsImageCount": 2936322,
+    "imageCount": 2936322,
     "lastUpdatedMillis": 1775235602701,
     "placeIds": [
       1927135
@@ -4035,7 +4035,7 @@
     "collectionId": "2026973",
     "endYear": 2013,
     "fsImageCount": 0,
-    "imageCount": 31149169,
+    "imageCount": 31149795,
     "lastUpdatedMillis": 1780453806644,
     "placeIds": [
       52
@@ -4072,7 +4072,7 @@
     "placeIds": [
       1927158
     ],
-    "recordCount": 9827520,
+    "recordCount": 9823212,
     "recordType": "CHURCH_RECORD",
     "region": "SOUTH_AMERICA",
     "startYear": 1565,
@@ -4146,8 +4146,8 @@
   {
     "collectionId": "4469403",
     "endYear": 2023,
-    "fsImageCount": 454292,
-    "imageCount": 454292,
+    "fsImageCount": 454313,
+    "imageCount": 454313,
     "lastUpdatedMillis": 1717808732855,
     "placeIds": [
       1927159
@@ -4368,6 +4368,22 @@
     "waypointUrl": null
   },
   {
+    "collectionId": "5000754",
+    "endYear": 2026,
+    "fsImageCount": 0,
+    "imageCount": 0,
+    "lastUpdatedMillis": 1797543384045,
+    "placeIds": [
+      1927159
+    ],
+    "recordCount": 27005870,
+    "recordType": "VITAL",
+    "region": "SOUTH_AMERICA",
+    "startYear": 1800,
+    "title": "Brazil, Index of Deceased Persons, 1800-2026",
+    "waypointUrl": null
+  },
+  {
     "collectionId": "2177273",
     "endYear": 2018,
     "fsImageCount": 41812,
@@ -4386,8 +4402,8 @@
   {
     "collectionId": "4469402",
     "endYear": 2022,
-    "fsImageCount": 906341,
-    "imageCount": 906341,
+    "fsImageCount": 906344,
+    "imageCount": 906344,
     "lastUpdatedMillis": 1717808719526,
     "placeIds": [
       1927159
@@ -7996,7 +8012,7 @@
     "placeIds": [
       2598924
     ],
-    "recordCount": 3429,
+    "recordCount": 3193,
     "recordType": "CHURCH_RECORD",
     "region": "OTHER",
     "startYear": 1591,
@@ -10726,7 +10742,7 @@
     "collectionId": "1921547",
     "endYear": 1911,
     "fsImageCount": 0,
-    "imageCount": 8618994,
+    "imageCount": 9351992,
     "lastUpdatedMillis": 1794585476004,
     "placeIds": [
       1986311,
@@ -12349,7 +12365,7 @@
     "collectionId": "2075052",
     "endYear": 1916,
     "fsImageCount": 0,
-    "imageCount": 15918119,
+    "imageCount": 15918118,
     "lastUpdatedMillis": 1766791142821,
     "placeIds": [
       1986340
@@ -12930,7 +12946,7 @@
     "placeIds": [
       1927007
     ],
-    "recordCount": 6983400,
+    "recordCount": 6956003,
     "recordType": "CHURCH_RECORD",
     "region": "EUROPE",
     "startYear": 1590,
@@ -13042,7 +13058,7 @@
     "placeIds": [
       52
     ],
-    "recordCount": 274118434,
+    "recordCount": 274118403,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1500,
@@ -14798,11 +14814,11 @@
     "endYear": 1960,
     "fsImageCount": 2921446,
     "imageCount": 2921446,
-    "lastUpdatedMillis": 1770146476548,
+    "lastUpdatedMillis": 1797589700104,
     "placeIds": [
       1927089
     ],
-    "recordCount": 2710678,
+    "recordCount": 2741591,
     "recordType": "GOVERNMENT",
     "region": "EUROPE",
     "startYear": 1792,
@@ -15086,11 +15102,11 @@
     "endYear": 1980,
     "fsImageCount": 246518,
     "imageCount": 246518,
-    "lastUpdatedMillis": 1782935062790,
+    "lastUpdatedMillis": 1797580600589,
     "placeIds": [
       1927089
     ],
-    "recordCount": 450069,
+    "recordCount": 450160,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1840,
@@ -15342,11 +15358,11 @@
     "endYear": 1914,
     "fsImageCount": 2311574,
     "imageCount": 2311574,
-    "lastUpdatedMillis": 1768693250765,
+    "lastUpdatedMillis": 1797583202821,
     "placeIds": [
       1927089
     ],
-    "recordCount": 2306783,
+    "recordCount": 2310944,
     "recordType": "GOVERNMENT",
     "region": "EUROPE",
     "startYear": 1793,
@@ -15714,7 +15730,7 @@
     "placeIds": [
       50
     ],
-    "recordCount": 1958434,
+    "recordCount": 1958069,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1785,
@@ -16492,8 +16508,8 @@
   {
     "collectionId": "1494474",
     "endYear": 1958,
-    "fsImageCount": 184908,
-    "imageCount": 184908,
+    "fsImageCount": 184160,
+    "imageCount": 184160,
     "lastUpdatedMillis": 1792801760709,
     "placeIds": [
       1927074
@@ -16610,7 +16626,7 @@
     "placeIds": [
       1927074
     ],
-    "recordCount": 70856117,
+    "recordCount": 70863419,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1499,
@@ -16990,11 +17006,11 @@
     "endYear": 1998,
     "fsImageCount": 1872814,
     "imageCount": 1872814,
-    "lastUpdatedMillis": 1792801178316,
+    "lastUpdatedMillis": 1797589676235,
     "placeIds": [
       1927074
     ],
-    "recordCount": 11973719,
+    "recordCount": 12219343,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1430,
@@ -17074,7 +17090,7 @@
     "placeIds": [
       1927074
     ],
-    "recordCount": 4545347,
+    "recordCount": 4776907,
     "recordType": "CHURCH_RECORD",
     "region": "EUROPE",
     "startYear": 1550,
@@ -17622,7 +17638,7 @@
       1986311,
       1986340
     ],
-    "recordCount": 60842,
+    "recordCount": 60820,
     "recordType": "VITAL",
     "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1778,
@@ -19706,7 +19722,7 @@
     "placeIds": [
       14
     ],
-    "recordCount": 1124902,
+    "recordCount": 1124691,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1824,
@@ -19802,7 +19818,7 @@
     "placeIds": [
       14
     ],
-    "recordCount": 7278194,
+    "recordCount": 7278192,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1871,
@@ -20068,13 +20084,13 @@
   {
     "collectionId": "1680829",
     "endYear": 1935,
-    "fsImageCount": 226989,
-    "imageCount": 226989,
+    "fsImageCount": 221038,
+    "imageCount": 221038,
     "lastUpdatedMillis": 1778272510417,
     "placeIds": [
       14
     ],
-    "recordCount": 998463,
+    "recordCount": 998021,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1815,
@@ -22036,13 +22052,13 @@
   {
     "collectionId": "1584963",
     "endYear": 1881,
-    "fsImageCount": 109789,
-    "imageCount": 109789,
+    "fsImageCount": 145324,
+    "imageCount": 145324,
     "lastUpdatedMillis": 1762231695666,
     "placeIds": [
       1927084
     ],
-    "recordCount": 3628796,
+    "recordCount": 3643832,
     "recordType": "VITAL",
     "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1620,
@@ -22410,7 +22426,7 @@
     "placeIds": [
       1927084
     ],
-    "recordCount": 381057,
+    "recordCount": 382316,
     "recordType": "VITAL",
     "region": "UNITED_KINGDOM_IRELAND",
     "startYear": 1619,
@@ -26378,7 +26394,7 @@
     "placeIds": [
       1927178
     ],
-    "recordCount": 105614,
+    "recordCount": 395137,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1906,
@@ -27018,7 +27034,7 @@
     "placeIds": [
       35
     ],
-    "recordCount": 22840,
+    "recordCount": 23254,
     "recordType": "MILITARY",
     "region": "UNITED_STATES",
     "startYear": 1861,
@@ -28372,13 +28388,13 @@
   {
     "collectionId": "5000012",
     "endYear": 1923,
-    "fsImageCount": 1137109,
-    "imageCount": 1137109,
-    "lastUpdatedMillis": 1792795845218,
+    "fsImageCount": 1135106,
+    "imageCount": 1135106,
+    "lastUpdatedMillis": 1797570184191,
     "placeIds": [
       1927075
     ],
-    "recordCount": 3019227,
+    "recordCount": 2844447,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1601,
@@ -29556,13 +29572,13 @@
   {
     "collectionId": "1675197",
     "endYear": 1915,
-    "fsImageCount": 44959,
-    "imageCount": 44959,
+    "fsImageCount": 43117,
+    "imageCount": 43117,
     "lastUpdatedMillis": 1791831349372,
     "placeIds": [
       52
     ],
-    "recordCount": 2538593,
+    "recordCount": 2521082,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1639,
@@ -29946,7 +29962,7 @@
     "placeIds": [
       52
     ],
-    "recordCount": 12026254,
+    "recordCount": 12024218,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1638,
@@ -30156,7 +30172,7 @@
     ],
     "recordCount": 16598,
     "recordType": "VITAL",
-    "region": "OTHER",
+    "region": "AFRICA",
     "startYear": 1770,
     "title": "Mauritius (\u00cele de France), ANOM, Civil Registration, 1700-1820",
     "waypointUrl": null
@@ -30172,7 +30188,7 @@
     ],
     "recordCount": 53013,
     "recordType": "VITAL",
-    "region": "OTHER",
+    "region": "AFRICA",
     "startYear": 1700,
     "title": "Mauritius (\u00cele de France), ANOM, Religious Records, 1700-1810",
     "waypointUrl": null
@@ -30188,7 +30204,7 @@
     ],
     "recordCount": 11713,
     "recordType": "VITAL",
-    "region": "OTHER",
+    "region": "AFRICA",
     "startYear": 1780,
     "title": "Mauritius (\u00cele de France), Civil Registration, 1780-1820",
     "waypointUrl": null
@@ -30282,7 +30298,7 @@
     "placeIds": [
       1927078
     ],
-    "recordCount": 29516010,
+    "recordCount": 29498245,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1559,
@@ -30394,7 +30410,7 @@
     "placeIds": [
       1928735
     ],
-    "recordCount": 1395378,
+    "recordCount": 1394903,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1627,
@@ -30490,7 +30506,7 @@
     "placeIds": [
       1928732
     ],
-    "recordCount": 4621624,
+    "recordCount": 4624923,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1513,
@@ -30522,7 +30538,7 @@
     "placeIds": [
       1928733
     ],
-    "recordCount": 1556128,
+    "recordCount": 1567738,
     "recordType": "VITAL",
     "region": "MEXICO",
     "startYear": 1604,
@@ -30538,7 +30554,7 @@
     "placeIds": [
       1928733
     ],
-    "recordCount": 1379675,
+    "recordCount": 1383848,
     "recordType": "GOVERNMENT",
     "region": "MEXICO",
     "startYear": 1861,
@@ -30554,7 +30570,7 @@
     "placeIds": [
       1928731
     ],
-    "recordCount": 12344060,
+    "recordCount": 12340860,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1518,
@@ -30602,7 +30618,7 @@
     "placeIds": [
       1928730
     ],
-    "recordCount": 1734644,
+    "recordCount": 1737939,
     "recordType": "VITAL",
     "region": "MEXICO",
     "startYear": 1860,
@@ -30618,7 +30634,7 @@
     "placeIds": [
       1928729
     ],
-    "recordCount": 5103959,
+    "recordCount": 5102795,
     "recordType": "VITAL",
     "region": "MEXICO",
     "startYear": 1545,
@@ -30650,7 +30666,7 @@
     "placeIds": [
       1928728
     ],
-    "recordCount": 9749114,
+    "recordCount": 9741637,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1590,
@@ -30682,7 +30698,7 @@
     "placeIds": [
       10490985
     ],
-    "recordCount": 5262735,
+    "recordCount": 5255355,
     "recordType": "CHURCH_RECORD",
     "region": "OTHER",
     "startYear": 1569,
@@ -30698,7 +30714,7 @@
     "placeIds": [
       1928726
     ],
-    "recordCount": 7178319,
+    "recordCount": 7175039,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1554,
@@ -30762,7 +30778,7 @@
     "placeIds": [
       1928727
     ],
-    "recordCount": 9291031,
+    "recordCount": 9323119,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1566,
@@ -30842,7 +30858,7 @@
     "placeIds": [
       1928723
     ],
-    "recordCount": 1159456,
+    "recordCount": 1145736,
     "recordType": "VITAL",
     "region": "MEXICO",
     "startYear": 1544,
@@ -30858,7 +30874,7 @@
     "placeIds": [
       1928723
     ],
-    "recordCount": 1439591,
+    "recordCount": 1435003,
     "recordType": "VITAL",
     "region": "MEXICO",
     "startYear": 1859,
@@ -30874,7 +30890,7 @@
     "placeIds": [
       1928722
     ],
-    "recordCount": 6887990,
+    "recordCount": 6888064,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1558,
@@ -30890,7 +30906,7 @@
     "placeIds": [
       1928722
     ],
-    "recordCount": 5179303,
+    "recordCount": 5183553,
     "recordType": "GOVERNMENT",
     "region": "MEXICO",
     "startYear": 1861,
@@ -30906,7 +30922,7 @@
     "placeIds": [
       1928721
     ],
-    "recordCount": 7154158,
+    "recordCount": 7215480,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1544,
@@ -31066,7 +31082,7 @@
     "placeIds": [
       1928716
     ],
-    "recordCount": 629605,
+    "recordCount": 632380,
     "recordType": "CHURCH_RECORD",
     "region": "MEXICO",
     "startYear": 1657,
@@ -31834,7 +31850,7 @@
     "placeIds": [
       18
     ],
-    "recordCount": 4267568,
+    "recordCount": 4267567,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1935,
@@ -33338,7 +33354,7 @@
     "placeIds": [
       38
     ],
-    "recordCount": 931934,
+    "recordCount": 934552,
     "recordType": "MILITARY",
     "region": "UNITED_STATES",
     "startYear": 1940,
@@ -33919,22 +33935,6 @@
     "region": "UNITED_STATES",
     "startYear": 1700,
     "title": "Montana, Wills and Deeds, ca. 1700s-2017",
-    "waypointUrl": null
-  },
-  {
-    "collectionId": "2796752",
-    "endYear": 1947,
-    "fsImageCount": 143907,
-    "imageCount": 143907,
-    "lastUpdatedMillis": 1780634759886,
-    "placeIds": [
-      19
-    ],
-    "recordCount": 141773,
-    "recordType": "MILITARY",
-    "region": "UNITED_STATES",
-    "startYear": 1940,
-    "title": "Montana, World War II Draft Registration Cards, 1940-1945",
     "waypointUrl": null
   },
   {
@@ -34858,7 +34858,7 @@
     "placeIds": [
       21
     ],
-    "recordCount": 35949,
+    "recordCount": 0,
     "recordType": "MILITARY",
     "region": "UNITED_STATES",
     "startYear": 1940,
@@ -35274,7 +35274,7 @@
     "placeIds": [
       42
     ],
-    "recordCount": 1801881,
+    "recordCount": 1801880,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1660,
@@ -35306,7 +35306,7 @@
     "placeIds": [
       42
     ],
-    "recordCount": 242214,
+    "recordCount": 242211,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1930,
@@ -35338,7 +35338,7 @@
     "placeIds": [
       1863885
     ],
-    "recordCount": 60107,
+    "recordCount": 60106,
     "recordType": "CHURCH_RECORD",
     "region": "OTHER",
     "startYear": 1675,
@@ -35354,7 +35354,7 @@
     "placeIds": [
       42
     ],
-    "recordCount": 289888,
+    "recordCount": 289887,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1682,
@@ -35370,7 +35370,7 @@
     "placeIds": [
       1863885
     ],
-    "recordCount": 788821,
+    "recordCount": 788819,
     "recordType": "GOVERNMENT",
     "region": "OTHER",
     "startYear": 1749,
@@ -35386,7 +35386,7 @@
     "placeIds": [
       42
     ],
-    "recordCount": 752125,
+    "recordCount": 752112,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1901,
@@ -35498,7 +35498,7 @@
     "placeIds": [
       42
     ],
-    "recordCount": 788846,
+    "recordCount": 788845,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1678,
@@ -35626,7 +35626,7 @@
     "placeIds": [
       42
     ],
-    "recordCount": 1903321,
+    "recordCount": 1903305,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1901,
@@ -35718,11 +35718,11 @@
     "endYear": 1915,
     "fsImageCount": 58660,
     "imageCount": 58660,
-    "lastUpdatedMillis": 1765441002928,
+    "lastUpdatedMillis": 1797063926157,
     "placeIds": [
       42
     ],
-    "recordCount": 2785397,
+    "recordCount": 2785376,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1915,
@@ -36330,7 +36330,7 @@
     "placeIds": [
       22
     ],
-    "recordCount": 3124555,
+    "recordCount": 3124530,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1950,
@@ -36340,13 +36340,13 @@
   {
     "collectionId": "2143225",
     "endYear": 1940,
-    "fsImageCount": 155452,
-    "imageCount": 155452,
+    "fsImageCount": 155433,
+    "imageCount": 155433,
     "lastUpdatedMillis": 1718382466182,
     "placeIds": [
       22
     ],
-    "recordCount": 2942326,
+    "recordCount": 2942324,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1829,
@@ -36394,7 +36394,7 @@
     "placeIds": [
       22
     ],
-    "recordCount": 1129705,
+    "recordCount": 1129704,
     "recordType": "MIGRATION",
     "region": "UNITED_STATES",
     "startYear": 1944,
@@ -36442,7 +36442,7 @@
     "placeIds": [
       22
     ],
-    "recordCount": 2333631,
+    "recordCount": 2333629,
     "recordType": "MILITARY",
     "region": "UNITED_STATES",
     "startYear": 1940,
@@ -36458,7 +36458,7 @@
     "placeIds": [
       22
     ],
-    "recordCount": 28826162,
+    "recordCount": 28826136,
     "recordType": "MIGRATION",
     "region": "UNITED_STATES",
     "startYear": 1909,
@@ -36602,7 +36602,7 @@
     "placeIds": [
       42
     ],
-    "recordCount": 24541092,
+    "recordCount": 24541090,
     "recordType": "MIGRATION",
     "region": "UNITED_STATES",
     "startYear": 1892,
@@ -36853,12 +36853,12 @@
     "collectionId": "1937489",
     "endYear": 1925,
     "fsImageCount": 0,
-    "imageCount": 7699854,
-    "lastUpdatedMillis": 1340450651000,
+    "imageCount": 7699851,
+    "lastUpdatedMillis": 1797103962792,
     "placeIds": [
       22
     ],
-    "recordCount": 11117922,
+    "recordCount": 11117919,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1925,
@@ -37062,7 +37062,7 @@
     "endYear": 2006,
     "fsImageCount": 103037,
     "imageCount": 103037,
-    "lastUpdatedMillis": 1789135605606,
+    "lastUpdatedMillis": 1797020912238,
     "placeIds": [
       1927083
     ],
@@ -37482,7 +37482,7 @@
     "placeIds": [
       20
     ],
-    "recordCount": 2641890,
+    "recordCount": 2641889,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1931,
@@ -40092,11 +40092,11 @@
     "imageCount": 2388,
     "lastUpdatedMillis": 1718448730135,
     "placeIds": [
-      5949697
+      26
     ],
     "recordCount": 103568,
     "recordType": "CENSUS",
-    "region": "ASIA_MIDDLE_EAST",
+    "region": "UNITED_STATES",
     "startYear": 1881,
     "title": "Palestine, Nablus, Population Registers, 1881-1917 \u0641\u0644\u0633\u0637\u064a\u0646\u066b \u0646\u0627\u0628\u0644\u0633\u060c \u062f\u0641\u0627\u062a\u0631 \u0627\u0644\u0646\u0641\u0641\u0648\u0633 \u0627\u0644\u0639\u062b\u0645\u0627\u0646\u064a\u0629\u066b \u0661\u0668\u0668\u0661-\u0661\u0669\u0661\u0667",
     "waypointUrl": null
@@ -40478,7 +40478,7 @@
     "placeIds": [
       23
     ],
-    "recordCount": 3652418,
+    "recordCount": 3652416,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1775,
@@ -40504,8 +40504,8 @@
   {
     "collectionId": "3535178",
     "endYear": 1999,
-    "fsImageCount": 121263,
-    "imageCount": 121263,
+    "fsImageCount": 133059,
+    "imageCount": 133059,
     "lastUpdatedMillis": 1718435543691,
     "placeIds": [
       23
@@ -40798,7 +40798,7 @@
     "placeIds": [
       23
     ],
-    "recordCount": 1830468,
+    "recordCount": 1830467,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1885,
@@ -41022,7 +41022,7 @@
     "placeIds": [
       23
     ],
-    "recordCount": 2647627,
+    "recordCount": 2647625,
     "recordType": "MILITARY",
     "region": "UNITED_STATES",
     "startYear": 1940,
@@ -43606,6 +43606,22 @@
     "waypointUrl": null
   },
   {
+    "collectionId": "3047821",
+    "endYear": 1947,
+    "fsImageCount": 184465,
+    "imageCount": 184465,
+    "lastUpdatedMillis": 1778881859739,
+    "placeIds": [
+      24
+    ],
+    "recordCount": 3203,
+    "recordType": "MILITARY",
+    "region": "UNITED_STATES",
+    "startYear": 1940,
+    "title": "Rhode Island, World War II Draft Registration Cards, 1940-1947",
+    "waypointUrl": null
+  },
+  {
     "collectionId": "4325043",
     "endYear": 1903,
     "fsImageCount": 394,
@@ -43630,7 +43646,7 @@
     "placeIds": [
       1927021
     ],
-    "recordCount": 118328,
+    "recordCount": 118234,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1755,
@@ -43710,7 +43726,7 @@
     "placeIds": [
       1927021
     ],
-    "recordCount": 27686,
+    "recordCount": 27670,
     "recordType": "VITAL",
     "region": "EUROPE",
     "startYear": 1793,
@@ -45592,6 +45608,22 @@
     "waypointUrl": null
   },
   {
+    "collectionId": "5000719",
+    "endYear": 1995,
+    "fsImageCount": 11656,
+    "imageCount": 11656,
+    "lastUpdatedMillis": 1797525429256,
+    "placeIds": [
+      1927167
+    ],
+    "recordCount": 41688,
+    "recordType": "VITAL",
+    "region": "EUROPE",
+    "startYear": 1499,
+    "title": "Spain, Archivo Diocesano de Valladolid, Religious Records, 1499-1995",
+    "waypointUrl": null
+  },
+  {
     "collectionId": "2015322",
     "endYear": 1897,
     "fsImageCount": 102181,
@@ -46147,7 +46179,7 @@
     "recordCount": 2196427,
     "recordType": "VITAL",
     "region": "EUROPE",
-    "startYear": 1565,
+    "startYear": 1564,
     "title": "Spain, Marriages, 1565-1950",
     "waypointUrl": null
   },
@@ -47728,7 +47760,7 @@
     "placeIds": [
       26
     ],
-    "recordCount": 1339376,
+    "recordCount": 1340024,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1840,
@@ -48048,7 +48080,7 @@
     "placeIds": [
       26
     ],
-    "recordCount": 241388,
+    "recordCount": 242212,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1903,
@@ -49686,8 +49718,8 @@
   {
     "collectionId": "3754697",
     "endYear": 1991,
-    "fsImageCount": 1285932,
-    "imageCount": 1285932,
+    "fsImageCount": 1276730,
+    "imageCount": 1276730,
     "lastUpdatedMillis": 1789193329565,
     "placeIds": [
       1
@@ -49944,11 +49976,11 @@
     "endYear": 1930,
     "fsImageCount": 0,
     "imageCount": 0,
-    "lastUpdatedMillis": 1755938679036,
+    "lastUpdatedMillis": 1797089892413,
     "placeIds": [
       1
     ],
-    "recordCount": 62524,
+    "recordCount": 62523,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1930,
@@ -50184,11 +50216,11 @@
     "endYear": 1920,
     "fsImageCount": 2387416,
     "imageCount": 2387416,
-    "lastUpdatedMillis": 1792245679057,
+    "lastUpdatedMillis": 1797072477093,
     "placeIds": [
       1
     ],
-    "recordCount": 107660184,
+    "recordCount": 107660118,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1920,
@@ -50200,11 +50232,11 @@
     "endYear": 1930,
     "fsImageCount": 2957015,
     "imageCount": 2957015,
-    "lastUpdatedMillis": 1796884231383,
+    "lastUpdatedMillis": 1797069164680,
     "placeIds": [
       1
     ],
-    "recordCount": 125179955,
+    "recordCount": 125179809,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1930,
@@ -50216,11 +50248,11 @@
     "endYear": 1940,
     "fsImageCount": 3841151,
     "imageCount": 3841151,
-    "lastUpdatedMillis": 1793914215540,
+    "lastUpdatedMillis": 1797068046478,
     "placeIds": [
       1
     ],
-    "recordCount": 134826560,
+    "recordCount": 134826453,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1940,
@@ -50230,8 +50262,8 @@
   {
     "collectionId": "4464515",
     "endYear": 1950,
-    "fsImageCount": 52764157,
-    "imageCount": 52764157,
+    "fsImageCount": 52764701,
+    "imageCount": 52764701,
     "lastUpdatedMillis": 1718589580181,
     "placeIds": [
       1
@@ -50820,6 +50852,22 @@
     "waypointUrl": "https://www.familysearch.org/service/cds/recapi/collections/2427894/waypoints"
   },
   {
+    "collectionId": "2758243",
+    "endYear": 1783,
+    "fsImageCount": 183,
+    "imageCount": 183,
+    "lastUpdatedMillis": 1750505182734,
+    "placeIds": [
+      1927089
+    ],
+    "recordCount": 26866,
+    "recordType": "MILITARY",
+    "region": "EUROPE",
+    "startYear": 1778,
+    "title": "United States, French Combatants in the Revolutionary War, 1778-1783",
+    "waypointUrl": null
+  },
+  {
     "collectionId": "2608510",
     "endYear": 2014,
     "fsImageCount": 44291,
@@ -50860,7 +50908,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 31808037,
+    "recordCount": 31807972,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1815,
@@ -50876,7 +50924,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 28662107,
+    "recordCount": 28662090,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1980,
@@ -51670,8 +51718,8 @@
   {
     "collectionId": "5000145",
     "endYear": 2023,
-    "fsImageCount": 28208175,
-    "imageCount": 28208175,
+    "fsImageCount": 28208134,
+    "imageCount": 28208134,
     "lastUpdatedMillis": 1721686400349,
     "placeIds": [
       1
@@ -51784,11 +51832,11 @@
     "endYear": 2009,
     "fsImageCount": 0,
     "imageCount": 0,
-    "lastUpdatedMillis": 1796828137437,
+    "lastUpdatedMillis": 1797096368248,
     "placeIds": [
       1
     ],
-    "recordCount": 875600494,
+    "recordCount": 875599697,
     "recordType": "OTHER",
     "region": "UNITED_STATES",
     "startYear": 1970,
@@ -51900,7 +51948,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 413857741,
+    "recordCount": 413856015,
     "recordType": "CENSUS",
     "region": "UNITED_STATES",
     "startYear": 1970,
@@ -52060,7 +52108,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 93945885,
+    "recordCount": 93945854,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1875,
@@ -52070,13 +52118,13 @@
   {
     "collectionId": "5000016",
     "endYear": 2007,
-    "fsImageCount": 63700462,
-    "imageCount": 63700462,
+    "fsImageCount": 63700453,
+    "imageCount": 63700453,
     "lastUpdatedMillis": 1676234156353,
     "placeIds": [
       1
     ],
-    "recordCount": 63700462,
+    "recordCount": 63700453,
     "recordType": "GOVERNMENT",
     "region": "UNITED_STATES",
     "startYear": 1936,
@@ -52284,7 +52332,7 @@
     "placeIds": [
       1
     ],
-    "recordCount": 32592786,
+    "recordCount": 32592780,
     "recordType": "MILITARY",
     "region": "UNITED_STATES",
     "startYear": 1917,
@@ -52300,12 +52348,28 @@
     "placeIds": [
       1
     ],
-    "recordCount": 9038844,
+    "recordCount": 9038842,
     "recordType": "MILITARY",
     "region": "UNITED_STATES",
     "startYear": 1938,
     "title": "United States, World War II Army Enlistment Records, 1938-1946",
     "waypointUrl": null
+  },
+  {
+    "collectionId": "1861144",
+    "endYear": 1942,
+    "fsImageCount": 19317962,
+    "imageCount": 19317962,
+    "lastUpdatedMillis": 1778720010599,
+    "placeIds": [
+      1
+    ],
+    "recordCount": 12217988,
+    "recordType": "MILITARY",
+    "region": "UNITED_STATES",
+    "startYear": 1942,
+    "title": "United States, World War II Draft Registration Cards, 1942",
+    "waypointUrl": "https://www.familysearch.org/service/cds/recapi/collections/1861144/waypoints"
   },
   {
     "collectionId": "1339071",
@@ -52322,22 +52386,6 @@
     "startYear": 1942,
     "title": "United States, World War II Draft Registration Cards, 1942",
     "waypointUrl": "https://www.familysearch.org/service/cds/recapi/collections/1339071/waypoints"
-  },
-  {
-    "collectionId": "1861144",
-    "endYear": 1942,
-    "fsImageCount": 19317962,
-    "imageCount": 19317962,
-    "lastUpdatedMillis": 1778720010599,
-    "placeIds": [
-      1
-    ],
-    "recordCount": 12217993,
-    "recordType": "MILITARY",
-    "region": "UNITED_STATES",
-    "startYear": 1942,
-    "title": "United States, World War II Draft Registration Cards, 1942",
-    "waypointUrl": "https://www.familysearch.org/service/cds/recapi/collections/1861144/waypoints"
   },
   {
     "collectionId": "2127320",
@@ -52508,7 +52556,7 @@
     "placeIds": [
       27
     ],
-    "recordCount": 39037,
+    "recordCount": 38668,
     "recordType": "CHURCH_RECORD",
     "region": "UNITED_STATES",
     "startYear": 1892,
@@ -52700,7 +52748,7 @@
     "placeIds": [
       27
     ],
-    "recordCount": 169582,
+    "recordCount": 169460,
     "recordType": "VITAL",
     "region": "UNITED_STATES",
     "startYear": 1888,
@@ -53436,7 +53484,7 @@
     "placeIds": [
       1927137
     ],
-    "recordCount": 17441487,
+    "recordCount": 17484098,
     "recordType": "VITAL",
     "region": "SOUTH_AMERICA",
     "startYear": 1576,
@@ -54486,9 +54534,9 @@
   {
     "collectionId": "4231103",
     "endYear": 1934,
-    "fsImageCount": 108047,
-    "imageCount": 108047,
-    "lastUpdatedMillis": 1749480366079,
+    "fsImageCount": 108055,
+    "imageCount": 108055,
+    "lastUpdatedMillis": 1797020912238,
     "placeIds": [
       46
     ],
@@ -54678,8 +54726,8 @@
   {
     "collectionId": "1419318",
     "endYear": 1912,
-    "fsImageCount": 718707,
-    "imageCount": 718707,
+    "fsImageCount": 718886,
+    "imageCount": 718886,
     "lastUpdatedMillis": 1789137984276,
     "placeIds": [
       1986311
@@ -54694,8 +54742,8 @@
   {
     "collectionId": "1426674",
     "endYear": 1912,
-    "fsImageCount": 518393,
-    "imageCount": 518393,
+    "fsImageCount": 518406,
+    "imageCount": 518406,
     "lastUpdatedMillis": 1769409171405,
     "placeIds": [
       1986311
@@ -54758,8 +54806,8 @@
   {
     "collectionId": "2075047",
     "endYear": 1912,
-    "fsImageCount": 728357,
-    "imageCount": 728357,
+    "fsImageCount": 744430,
+    "imageCount": 744430,
     "lastUpdatedMillis": 1789117373457,
     "placeIds": [
       1986311
@@ -54870,8 +54918,8 @@
   {
     "collectionId": "2075048",
     "endYear": 1912,
-    "fsImageCount": 415943,
-    "imageCount": 415943,
+    "fsImageCount": 416032,
+    "imageCount": 416032,
     "lastUpdatedMillis": 1758635679621,
     "placeIds": [
       1927080
@@ -55382,8 +55430,8 @@
   {
     "collectionId": "3158876",
     "endYear": 2017,
-    "fsImageCount": 1266,
-    "imageCount": 1266,
+    "fsImageCount": 1272,
+    "imageCount": 1272,
     "lastUpdatedMillis": 1717808628094,
     "placeIds": [
       58
@@ -55575,7 +55623,7 @@
     "collectionId": "1408729",
     "endYear": 1970,
     "fsImageCount": 0,
-    "imageCount": 1504150,
+    "imageCount": 1504151,
     "lastUpdatedMillis": 1775603248832,
     "placeIds": [
       28
